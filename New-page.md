@@ -1,2 +1,3 @@
 Welcome to the learn-git wiki!
-first run this command
+first run this commandthen initial git
+1. ## * Copy the code from desktop# 
